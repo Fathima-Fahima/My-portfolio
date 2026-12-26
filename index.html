@@ -48,6 +48,30 @@ function sayHello() {
   <h3>My Portfolio Website</h3>
   <p>This is my first website. I made it using HTML, CSS and JavaScript, and I published it online using GitHub Pages.</p>
 </div>
+<div style="background:#1e293b; padding:20px; margin:20px auto; max-width:400px; border-radius:15px;">
+  <h3>Calculator</h3>
+  <p>A simple calculator I made using JavaScript.</p>
+  <input id="num1" type="number" placeholder="First number" style="padding:8px; width:120px;">
+  <input id="num2" type="number" placeholder="Second number" style="padding:8px; width:120px;">
+  <br><br>
+  <button onclick="calc('+')">+</button>
+  <button onclick="calc('-')">-</button>
+  <button onclick="calc('*')">×</button>
+  <button onclick="calc('/')">÷</button>
+  <p id="result"></p>
+</div>
+<script>
+function calc(op) {
+  let a = Number(document.getElementById("num1").value);
+  let b = Number(document.getElementById("num2").value);
+  let ans;
+  if (op == '+') ans = a + b;
+  if (op == '-') ans = a - b;
+  if (op == '*') ans = a * b;
+  if (op == '/') ans = a / b;
+  document.getElementById("result").innerText = "Answer: " + ans;
+}
+</script>
   <h2>Contact Me</h2>
 <a href="https://wa.me/94769949832" style="background:#25D366; color:white; padding:12px 25px; border-radius:25px; text-decoration:none; font-weight:bold;">Chat on WhatsApp</a>
 <body>
